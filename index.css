@@ -52,6 +52,7 @@ form button:hover {
 
 .expense-table th,
 .expense-table td {
+  
   padding: 10px;
   border: 1px solid #ddd;
   text-align: left;
